@@ -262,4 +262,5 @@ Note: Use Python version: 3.8.5
   | Parth Sakariya | [Github](https://github.com/parth-12) | [Email](mailto:parthsakariya12@icloud.com) | [LinkedIn](https://www.linkedin.com/in/parth-sakariya-1886b2193/) | [Instagram](https://www.instagram.com/parth_sak12/) |
   
 #   - G e s t u r e - C o n t r o l l e d - V i r t u a l - M o u s e  
+ #   - G e s t u r e - C o n t r o l l e d - V i r t u a l - M o u s e  
  
