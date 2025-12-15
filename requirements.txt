@@ -1,0 +1,11 @@
+pyttsx3==2.90
+SpeechRecognition==3.10.4
+pynput==1.8.1
+pyautogui==0.9.54
+wikipedia==1.4.0
+opencv-python==4.8.0.76
+mediapipe
+comtypes==1.1.14
+pycaw==20181226
+screen-brightness-control==0.13.0
+eel==0.14.0
